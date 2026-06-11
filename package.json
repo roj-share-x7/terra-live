@@ -1,0 +1,10 @@
+{
+  "name": "terra-live",
+  "version": "1.0.0",
+  "description": "TERRA LIVE — Real-time Earth observation command center",
+  "type": "module",
+  "scripts": {
+    "start": "node -e \"import('./server.js')\"",
+    "test": "node --test \"tests/**/*.test.mjs\""
+  }
+}

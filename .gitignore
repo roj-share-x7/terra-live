@@ -1,0 +1,4 @@
+.claude/
+seed.html
+shots/seed-cache.json
+node_modules/
